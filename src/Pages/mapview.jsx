@@ -16,7 +16,7 @@ const location = {
 };
 export let Mapview = () => {
 	return (
-		<main className='w-full relative'>
+		<main className='w-[84%] relative'>
 			<Topnav header={'Map view'} />
 			{/* <Card className='h-[300px] p-0 overflow-hidden'> */}
 			<Map

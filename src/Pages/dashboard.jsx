@@ -51,7 +51,7 @@ export let Dashboard = () => {
 	}, []);
 
 	return (
-		<main className='w-full relative'>
+		<main className='w-[84%] border-2 relative'>
 			<Topnav header={'Dashboard'} membership='premium' />
 			<section
 				ref={wrapperRef}

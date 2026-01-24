@@ -7,7 +7,7 @@ import { FaPaperPlane } from 'react-icons/fa';
 
 export let Messages = () => {
 	return (
-		<main className='w-full relative'>
+		<main className='w-[84%] relative'>
 			<Topnav header={'Messages'} />
 			<section className='flex items-start mt-25 bg-white border shadow-cover w-[95%] rounded-2xl h-[80%] justify-self-center'>
 				<div className='md:w-2/6 sm:w-3/6 w-full border-r h-full'>

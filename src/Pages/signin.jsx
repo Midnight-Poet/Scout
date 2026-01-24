@@ -58,7 +58,7 @@ export let Loginpage = () => {
 };
 let Login = () => {
 	return (
-		<div className='justify-self-center w-full sm:w-5/6 transition duration-500'>
+		<div className='justify-self-center w-full sm:w-5/6 md:w-1/2 transition duration-500'>
 			<div className='text-center my-5'>
 				<h2>Welcome back...</h2>
 				<p className='text-sm text-dark-black-500'>
@@ -76,8 +76,12 @@ let Login = () => {
 			<p className='text-right text-dark-black-500 text-sm my-3'>
 				Forgot your password?
 			</p>
-			<div className='w-full py-2 px-3 bg-primary-800 text-white text-center rounded-full'>
-				<button>Login</button>
+			<div>
+				<Link to={'/dashboard'}>
+					<button className='w-full py-2 px-3 cursor-pointer bg-primary-800 text-white text-center rounded-full'>
+						Log In
+					</button>
+				</Link>
 			</div>
 
 			<p className='w-full text-center my-5 text-dark-black-500 px-2 text-base before:absolute before:border-t-dark-black-300 dark:before:border-t-white before:border-t before:w-full before:left-0 before:top-[50%] before:-z-10 relative dark:bg-'>
@@ -108,7 +112,7 @@ let Login = () => {
 
 let Newacct = () => {
 	return (
-		<div className='justify-self-center w-full sm:w-5/6 transition duration-500'>
+		<div className='justify-self-center w-full sm:w-5/6 md:w-1/2 transition duration-500'>
 			<div className='text-center my-5'>
 				<h2>Welcome To Scout</h2>
 				<p className='text-sm text-dark-black-500'>
@@ -136,8 +140,12 @@ let Newacct = () => {
 			<p className='text-right text-dark-black-500 text-sm my-3'>
 				Forgot your password?
 			</p>
-			<div className='w-full py-2 px-3 bg-primary-800 text-white text-center rounded-full'>
-				<button>Sign Up</button>
+			<div>
+				<Link to={'/dashboard'}>
+					<button className='w-full py-2 px-3 cursor-pointer bg-primary-800 text-white text-center rounded-full'>
+						Sign Up
+					</button>
+				</Link>
 			</div>
 
 			<p className='w-full text-center my-5 text-dark-black-500 px-2 text-base before:absolute before:border-t-dark-black-300 dark:before:border-t-white before:border-t before:w-full before:left-0 before:top-[50%] before:-z-10 relative dark:bg-'>
