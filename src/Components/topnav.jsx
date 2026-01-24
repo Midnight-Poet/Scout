@@ -22,12 +22,12 @@ export let Topnav = (props) => {
 				</li>
 			</ul> */}
 
-			<div className='flex items-center gap-2 border rounded-full py-2 px-3'>
+			<div className='flex items-center gap-2  w-1/3 shadow-cover border rounded-full py-2 px-3'>
 				<HiOutlineMagnifyingGlass className='text-dark-black-500 text-2xl' />
 				<input
 					type='text'
 					className='outline-none '
-					placeholder='Search for a Lodge...'
+					placeholder='Search...'
 				/>
 			</div>
 			<div className='flex items-center gap-3'>
